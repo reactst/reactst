@@ -6,11 +6,20 @@ Running [Gintech](https://gintech.hr), a one-person IT business in Split, Croati
 
 Looking after company computers and networks, fixing hardware, setting up security systems and keeping email safe from fakes. Also building clean, secure and scalable webapps and webpages.
 
-## Something I built
+## Things I built
 
-[domene.gintech.hr](https://domene.gintech.hr) answers "who's behind this domain?". Type one in and see who registered it, how it's set up and how secure it is. The [code is here](https://github.com/reactst/domene).
-
-[cherina.com.hr](https://cherina.com.hr) is a retro terminal game. It shows you charts of odd coincidences, and you guess which ones are real and which are faked.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://domene.gintech.hr"><img src="images/domene.png" alt="A domain report for wikipedia.org with a security grade of B"></a>
+      <p><a href="https://domene.gintech.hr">domene.gintech.hr</a> answers "who's behind this domain?". Type one in and see who registered it, how it's set up and how secure it is. The <a href="https://github.com/reactst/domene">code is here</a>.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://cherina.com.hr"><img src="images/cherina.png" alt="A cherina round: a green terminal-style chart with True and False buttons"></a>
+      <p><a href="https://cherina.com.hr">cherina.com.hr</a> is a retro terminal game. It shows you charts of odd coincidences, and you guess which ones are real and which are faked.</p>
+    </td>
+  </tr>
+</table>
 
 ## Homelab
 
@@ -22,4 +31,4 @@ Off the clock, there's usually a car to poke at, from the wiring to the engine, 
 
 ## Say hi
 
-[gintech.hr](https://gintech.hr) or [roko@gintech.hr](mailto:roko@gintech.hr)
+Need a hand with your company's IT or a new website? Get in touch at [roko@gintech.hr](mailto:roko@gintech.hr).
