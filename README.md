@@ -1,24 +1,25 @@
 # Hi, I'm Roko 👋
 
-I'm the founder of **Gintech** ([gintech.hr](https://gintech.hr)), an IT service and computer repair business based in Croatia. I specialize in hardware diagnostics, server administration, and building reliable tech infrastructure. 
+I run [Gintech](https://gintech.hr), a one-person IT business in Split, Croatia. At Gintech we build and maintain secure systems.
 
-### 🛠️ What I'm currently working on
-* **Growing Gintech:** Providing hardware service, maintenance, and IT solutions.
-* **Homelab & Server Admin:** Running and configuring TrueNAS setups, managing network traffic with mitmproxy, and fine-tuning Jellyfin media servers (including M3U IPTV tuners and LAPSE subtitle sync).
-* **Networking & Web:** Managing domain DNS and email hosting routing via Cloudflare and Purelymail, as well as auditing web privacy policies for AZOP/GDPR compliance.
+## Work
 
-### 💻 Tech & Tools
-* **Infrastructure:** TrueNAS, Cloudflare, Purelymail, mitmproxy, DNS Management
-* **Hardware:** Deep-level hardware diagnostics, multimeter testing, and electronics troubleshooting
-* **Media:** Jellyfin
-* **Design:** I'm a firm believer that code and branding alike look best in the *Fragment Mono* or similar fixed width typefaces.
+Day to day that means looking after companies' computers and office networks, repairing hardware and setting up security systems. I also harden DNS and email against spoofing and phishing (SPF, DKIM, DMARC).
 
-### 🚗 Outside of IT
-When I'm not fixing computers or troubleshooting MX records, you can find me:
-* **Under the hood:** Diagnosing vehicle electrical systems and diving into engine mechanics.
-* **Gaming:** Mostly simulation games.
-* **Media:** Watching *It's Always Sunny in Philadelphia* or watching brainrot on TikTok.
+I build clean, secure and scalable webapps and webpages.
 
-### 📫 Let's Connect
-* **Website:** [gintech.hr](https://gintech.hr)
-* **E-Mail:** [roko@gintech.hr](roko@gintech.hr)
+## Something I built
+
+[domene.gintech.hr](https://domene.gintech.hr) answers "who's behind this domain?". Type one in and it digs up the registration, email, DNS, SSL and server info, then gives it a security grade. The [code is here](https://github.com/reactst/domene).
+
+## Homelab
+
+I'm also a homelabber. At home there's a TrueNAS box and Jellyfin, where I mess with M3U IPTV tuners and LAPSE subtitle sync. I like watching what goes over my network with mitmproxy too.
+
+## Away from work
+
+I poke around car electrics and engines, play mostly sim games, and watch *It's Always Sunny in Philadelphia* or brainrot on TikTok. I also think code and branding look best in Fragment Mono, or really any monospace font.
+
+## Say hi
+
+[gintech.hr](https://gintech.hr) or [roko@gintech.hr](mailto:roko@gintech.hr)
