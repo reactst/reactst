@@ -25,6 +25,20 @@ Looking after company computers and networks, fixing hardware, setting up securi
 
 A proud homelabber, with a storage and media server, a DHCP server and a network split into custom subnets and VLANs. Watching the traffic is part of the fun. Ads are not welcome, so AdGuard blocks them across the whole network.
 
+The server is built mostly from spare and throwaway parts.
+
+| | Server | Main machine |
+|---|---|---|
+| OS | TrueNAS | Windows 11 |
+| Motherboard | MSI Z87-G45 | ASUS TUF Gaming B550-Plus |
+| CPU | Intel Core i7-4770K | AMD Ryzen 7 5800X |
+| GPU | None | NVIDIA RTX 2060 |
+| RAM | 32 GB DDR3, 1600 MHz | 32 GB DDR4, 3200 MHz |
+| Boot drive | 240 GB SATA | 500 GB NV2 NVMe |
+| Storage | 4x 1 TB in RAIDZ1 | 2x 240 GB SATA in RAID 0 |
+| Cache | 128 GB NVMe | |
+| Network | 2.5 GbE add-in card | |
+
 ## Away from work
 
 Off the clock, there's usually a car to poke at, from the wiring to the engine, or a sim game running. Evenings go to *It's Always Sunny in Philadelphia* and a questionable amount of TikTok brainrot.
